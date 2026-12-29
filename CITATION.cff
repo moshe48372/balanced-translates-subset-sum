@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Balanced translates for deterministic Subset Sum: A parameterized time bound with exponent 2/5 for distinct sums"
+authors:
+  - family-names: Barak
+    given-names: Moshe
+    orcid: "https://orcid.org/0009-0002-5772-2058"
+doi: 10.5281/zenodo.25759782
+date-released: 2026-12-29
+license: CC-BY-4.0
